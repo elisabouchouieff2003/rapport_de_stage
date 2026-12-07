@@ -1,0 +1,16 @@
+{
+  "name": "rapport-stage-page-accueil",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+ "scripts": {
+  "sass": "sass --watch src/scss/styles.scss:assets/css/styles.css"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "sass": "^1.108.2"
+  }
+}

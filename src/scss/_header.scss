@@ -1,0 +1,86 @@
+header {
+    font-size: 1.2rem;
+}
+
+//logo
+.logo {
+    .logo-computer {
+        fill: $logo-gray;
+        transition: fill 500ms ease;
+    }
+
+    .logo-text {
+        fill: $logo-gray;
+        transition:
+            fill 500ms ease;
+
+
+    }
+
+    .my_name {
+        stroke: $primary;
+        stroke-width: 0;
+        transition:
+            fill 500ms ease,
+            stroke-width 500ms ease;
+
+    }
+
+    .logo-pen {
+        transition:
+            fill 500ms ease;
+    }
+
+    &:hover,
+    &:focus {
+        .logo-pen {
+            fill: $logo-gray;
+            transition: fill 500ms ease;
+            animation: penMove 0.6s ease;
+        }
+
+        .logo-computer {
+            fill: $primary;
+        }
+
+        .my_name {
+            stroke-width: $stroke-bold;
+            stroke: $logo-gray;
+            transition:
+                fill 500ms ease,
+                stroke-width 500ms ease;
+
+        }
+
+        .logo-text {
+            fill: $primary;
+            transition:
+                fill 500ms ease;
+
+        }
+    }
+}
+
+@keyframes penMove {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+
+  100% {
+    transform: translate(8px, -10px) rotate(10deg);
+  }
+} 
+
+
+.nav-link {
+    color: $text-color;
+
+    &:hover,
+    &:focus {
+        color: $primary;
+    }
+}
+
+.nav-item {
+    padding: 4px;
+}

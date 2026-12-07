@@ -1,0 +1,11 @@
+// 1. Mes variables : AVANT Bootstrap, pour écraser ses valeurs !default
+@import "variables";
+
+// 2. Bootstrap (lit $primary, $secondary... déjà définis)
+@import "bootstrap/bootstrap";
+
+// 3. Mes styles (ont accès aux variables et mixins de Bootstrap)
+@import "mixins";
+@import "header";
+@import "global";
+

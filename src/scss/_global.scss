@@ -1,0 +1,93 @@
+/* Global styles */
+body {
+    background-color: $background-color;
+    font-family: $font-family-base;
+    line-height: $line-height-base;
+}
+
+
+
+//Element en SVG
+.primary {
+    fill: $primary;
+}
+
+
+//Boutons
+.btn-primary {
+    background-color: $primary;
+    border-color: $primary;
+    color: $text-button;
+    border-radius: $border-radius;
+    padding: 0.4rem 1rem;
+
+    &:hover {
+        background-color: #521459;
+        border-color: #521459;
+    }
+}
+
+.btn-outline-primary {
+    border-color: $primary;
+    color: $primary;
+
+    &:hover {
+        background-color: $primary;
+        border-color: $primary;
+        color: $text-button;
+    }
+
+}
+
+
+//footer
+.clipped {
+    clip-path: polygon(100% 0%, 100% 100%, 0% 100%, 0% 0%, 51% 65%);
+    background-color: rgba(0, 0, 0, 0.758);
+    padding-bottom: 8rem;
+}
+
+//Portfolio section
+.portfolio-card {
+    position: relative;
+    overflow: hidden;
+
+    .article-overview {
+        position: absolute;
+        inset: 0;
+        padding: 20px;
+        text-align: center;
+
+        opacity: 0;
+        transform: translateY(-100%);
+
+        background-color: $text-color;
+        color: $text-button;
+
+        transition:
+            opacity 0.34s ease-out,
+            transform 0.42s cubic-bezier(0.748, 0.489, 0.836, 0.422);
+    }
+
+    /* Au survol de la carte */
+    &:hover .article-overview,
+    &:focus-within .article-overview {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Écrans tactiles */
+@media (hover: none) {
+    .portfolio-card .article-overview {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Accessibilité : réduire les animations */
+@media (prefers-reduced-motion: reduce) {
+    .portfolio-card .article-overview {
+        transition: none;
+    }
+}
