@@ -11882,7 +11882,7 @@ header {
 .logo:hover .logo-pen, .logo:focus .logo-pen {
   fill: #403E41;
   transition: fill 500ms ease;
-  animation: penMove 0.6s ease;
+  animation: penMove 0.6s ease infinite alternate-reverse;
 }
 .logo:hover .logo-computer, .logo:focus .logo-computer {
   fill: #9e5892;
@@ -11916,6 +11916,34 @@ header {
   padding: 4px;
 }
 
+.btn-primary.btn-contact {
+  position: relative;
+  padding-left: 2.8rem;
+}
+.btn-primary.btn-contact .bi-send-fill {
+  position: absolute;
+  left: 1rem;
+}
+
+.btn-primary.btn-contact:hover .bi-send-fill {
+  animation: sentMove 0.28s ease;
+}
+
+@keyframes sentMove {
+  0% {
+    transform: translate(0px, 0px);
+  }
+  50% {
+    transform: translate(36px, -28px);
+  }
+  85% {
+    transform: translate(-34px, 26px);
+    opacity: 0;
+  }
+  100% {
+    transform: translate(0px, 0px);
+  }
+}
 /* Global styles */
 body {
   background-color: #fff3fd;

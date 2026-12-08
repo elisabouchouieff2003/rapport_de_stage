@@ -36,7 +36,7 @@ header {
         .logo-pen {
             fill: $logo-gray;
             transition: fill 500ms ease;
-            animation: penMove 0.6s ease;
+            animation: penMove 0.6s ease infinite alternate-reverse;
         }
 
         .logo-computer {
@@ -62,14 +62,16 @@ header {
 }
 
 @keyframes penMove {
-  0% {
-    transform: translate(0, 0) rotate(0deg);
-  }
+    0% {
+        transform: translate(0, 0) rotate(0deg);
+    }
 
-  100% {
-    transform: translate(8px, -10px) rotate(10deg);
-  }
-} 
+
+
+    100% {
+        transform: translate(8px, -10px) rotate(10deg);
+    }
+}
 
 
 .nav-link {
@@ -84,3 +86,41 @@ header {
 .nav-item {
     padding: 4px;
 }
+
+//animation avion
+
+.bi-send-fill {}
+
+
+.btn-primary.btn-contact {
+    position: relative;
+    padding-left: 2.8rem;
+
+    .bi-send-fill {
+        position: absolute;
+        left: 1rem;
+        
+
+    }
+}
+.btn-primary.btn-contact:hover .bi-send-fill{
+            animation: sentMove 0.28s ease;
+        }
+
+@keyframes sentMove {
+    0%{
+        transform: translate(0px, 0px);
+    }
+    50%{
+        transform: translate(36px, -28px);
+    }
+    85%{
+        transform: translate(-34px, 26px);
+        opacity: 0;
+    }
+    100%{
+        transform: translate(0px, 0px);
+    }
+
+}
+
